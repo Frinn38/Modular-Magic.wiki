@@ -4,6 +4,6 @@ You can see here implementation and examples of Blood Magic compatibility.
 
 Current implementations :
 
- - Demonic Will
- - Life Essence
+ - Blood Magic Demonic Will
+ - Blood Magic Life Essence
 
