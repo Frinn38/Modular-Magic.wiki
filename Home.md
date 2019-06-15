@@ -6,4 +6,5 @@ Current implementations :
 
  - Blood Magic Demonic Will
  - Blood Magic Life Essence
+ - Thaumcraft Essentia
 
