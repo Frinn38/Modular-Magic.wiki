@@ -20,7 +20,9 @@ This is a default implementation of GP compat :
 }
 
 type : The requirement type, "grid" for XU2 GP.
+
 io-type : The input/output type.
+
 power : A positive number, will be the GP used/produced by the recipe.
 
 # Example :
