@@ -32,8 +32,11 @@ For the recipe json, this is the requirement pattern :
 }
 
 type : The type of the requirement, "lifeessence" for LP requirement.
+
 io-type : The input/output type.
+
 essenceamount : Amount of LP that will be consumed/produced each time the recipe is completed.
+
 essencepertick : Amount of LP that will be consumed/produced each tick when the machine is working.
 
 Note that you can't specify both "essenceamount" and "essencepertick" !
