@@ -21,8 +21,11 @@ This is a recipe syntax :
 }
 
 type : The requirement type, "aspect" for Essentia requirement.
+
 io-type : The input/Output type.
+
 aspect : The aspect type, see Thaumcraft doc for a full aspect list, will also accepts addons aspects.
+
 amount : The amount consumed/produced by the recipe, min 0 and max 250.
 
 All those fields are required !
