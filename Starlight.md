@@ -34,8 +34,8 @@ amount: A positive number, will be the starlight needed/produced by the recipe.
 A little note about the amount of starlight needed to fulfill the astral sorcery altars.
  - Luminous crafting table : 1000 starlight
  - Starlight crafting altar : 2000 starlight
- - Celestial altar : 3000 starlight
- - Iridescent altar : 4000 starlight
+ - Celestial altar : 4000 starlight
+ - Iridescent altar : 8000 starlight
 
 # Examples
 Recipe that need 1000 starlight to produce 1 bucket of liquid starlight : [pastebin](https://pastebin.com/4FrvnRfh) 
