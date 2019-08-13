@@ -28,9 +28,9 @@ Add a requirement with those properties :
 
 "io-type": "input",
 
-"willtype": "raw",
+"will-type": "raw",
 
-"willamount": 50
+"amount": 50
 
 }
 
