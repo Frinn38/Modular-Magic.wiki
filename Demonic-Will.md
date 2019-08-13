@@ -46,7 +46,7 @@ willtype : The type of demonic will produced/consumed, available will types : ra
 
 willamount : The amount of will consumed/produced, Min 0, Max 100
 
-max & min : The maximum/minimum amount of starlight that can be in the chunk. (By default max:100 & min:0)
+max & min : The maximum/minimum amount of starlight that can be in the chunk. By default max:100 & min:0 Note that this is per recipe.
 
 # Examples :
 
