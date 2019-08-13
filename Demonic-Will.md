@@ -30,7 +30,11 @@ Add a requirement with those properties :
 
 "will-type": "raw",
 
-"amount": 50
+"amount": 50,
+
+"max" : 200, //Optional
+
+"min" : -100 //Optional
 
 }
 
@@ -41,6 +45,8 @@ io-type : The type of input/output interaction, available io-types: input, outpu
 willtype : The type of demonic will produced/consumed, available will types : raw, corrosive, destructive, vengeful, steadfast
 
 willamount : The amount of will consumed/produced, Min 0, Max 100
+
+max & min : The maximum/minimum amount of starlight that can be in the chunk. (By default max:100 & min:0)
 
 # Examples :
 
